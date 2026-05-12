@@ -36,7 +36,7 @@ This is a Flutter application developed for the students of PDA College of Engin
 
 
 ## Contributors
-Syed Yaseen Raza <br>
+Syed Yaseen Raza  [https://github.com/yaseeen96] <br>
 Venkatesh Patil [https://github.com/ven-p1] <br>
 Spoorti Patil[https://github.com/spoortip02]
 
